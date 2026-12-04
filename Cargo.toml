@@ -16,7 +16,7 @@ console_error_panic_hook = "0.1"
 gloo-file = "0.4"
 gloo-timers = "0.4"
 console_log = "1"
-glam = "0.33"
+glam = "0.34"
 iced = { git = "https://github.com/iced-rs/iced", rev = "8ff48c42b0d5188223501ea1ccc506fd5beaf36a", default-features = false }
 include_dir = "0.7"
 js-sys = "0.3"
