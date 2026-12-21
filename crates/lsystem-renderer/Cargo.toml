@@ -23,7 +23,7 @@ wgpu.workspace = true
 
 [build-dependencies]
 wesl = "0.6"
-wgsl_to_wgpu = "0.19"
+wgsl_to_wgpu = "0.20"
 
 [dev-dependencies]
 criterion = "0.8.2"
